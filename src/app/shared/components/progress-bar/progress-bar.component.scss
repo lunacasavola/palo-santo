@@ -1,0 +1,21 @@
+.progress__meta {
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 0.4rem;
+  font-size: 0.8rem;
+  color: var(--palo-navy-muted);
+}
+
+.progress__track {
+  height: 0.55rem;
+  border-radius: 999px;
+  background: var(--palo-cream-deep);
+  overflow: hidden;
+}
+
+.progress__fill {
+  height: 100%;
+  border-radius: inherit;
+  background: linear-gradient(90deg, var(--palo-green), #4f8d6b);
+  transition: width 220ms ease;
+}

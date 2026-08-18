@@ -1,0 +1,30 @@
+<section class="panel" *ngIf="snapshot as game">
+  <header class="panel__header">
+    <h1>Finanzas</h1>
+    <p>Indicadores mock — el motor económico llega en fases siguientes.</p>
+  </header>
+
+  <div class="panel__stats">
+    <app-stat-card label="Capital" [value]="game.capital | arsMoney"></app-stat-card>
+    <app-stat-card label="Ingresos" [value]="game.revenue | arsMoney"></app-stat-card>
+    <app-stat-card label="Gastos" [value]="game.expenses | arsMoney"></app-stat-card>
+    <app-stat-card label="Resultado" [value]="game.profit | arsMoney"></app-stat-card>
+  </div>
+
+  <article class="chart" aria-label="Evolución mensual ilustrativa">
+    <h2>Flujo mensual (demo)</h2>
+    <div class="chart__bars">
+      <div class="chart__col" *ngFor="let month of monthlyFlow">
+        <div class="chart__stack">
+          <span class="chart__bar chart__bar--expense" [style.height.%]="month.expense"></span>
+          <span class="chart__bar chart__bar--income" [style.height.%]="month.income"></span>
+        </div>
+        <span class="chart__label">{{ month.label }}</span>
+      </div>
+    </div>
+    <p class="chart__legend">
+      <span class="dot dot--income"></span> Ingresos
+      <span class="dot dot--expense"></span> Gastos
+    </p>
+  </article>
+</section>

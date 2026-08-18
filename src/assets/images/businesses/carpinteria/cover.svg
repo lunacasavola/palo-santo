@@ -1,0 +1,12 @@
+﻿<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 400" role="img" aria-label="Carpintería">
+  <defs>
+    <linearGradient id="g" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#c4a484"/>
+      <stop offset="100%" stop-color="#f3ede3"/>
+    </linearGradient>
+  </defs>
+  <rect width="640" height="400" fill="url(#g)"/>
+  <circle cx="520" cy="70" r="54" fill="#fffcf7" opacity="0.45"/>
+  <rect x="120" y="110" width="180" height="120" rx="12" fill="#8b5e3c"/><rect x="150" y="140" width="50" height="90" fill="#f3ede3" opacity="0.35"/>
+  <text x="40" y="350" font-family="Georgia, serif" font-size="36" fill="#1b2a41">Carpintería</text>
+</svg>

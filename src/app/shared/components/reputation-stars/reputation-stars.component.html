@@ -1,0 +1,14 @@
+<div
+  class="stars"
+  [class.stars--compact]="compact"
+  [attr.aria-label]="value + ' de ' + max + ' estrellas'"
+  role="img"
+>
+  <span
+    *ngFor="let star of stars"
+    class="stars__item"
+    [class.stars__item--full]="star === 'full'"
+    [class.stars__item--half]="star === 'half'"
+    aria-hidden="true"
+  >★</span>
+</div>

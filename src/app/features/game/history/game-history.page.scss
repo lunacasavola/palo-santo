@@ -1,0 +1,78 @@
+.panel {
+  padding: 1.1rem 1.1rem 1.6rem;
+}
+
+.panel__header h1 {
+  margin: 0;
+  font-family: var(--palo-font-display);
+  font-size: 1.7rem;
+}
+
+.panel__header p {
+  margin: 0.4rem 0 1rem;
+  color: var(--palo-navy-muted);
+}
+
+.timeline {
+  list-style: none;
+  margin: 0;
+  padding: 0 0 0 0.4rem;
+  border-left: 2px solid var(--palo-green-soft);
+}
+
+.timeline__item {
+  position: relative;
+  padding: 0 0 1rem 1rem;
+}
+
+.timeline__marker {
+  position: absolute;
+  left: -0.45rem;
+  top: 0.35rem;
+  width: 0.7rem;
+  height: 0.7rem;
+  border-radius: 50%;
+  background: var(--palo-green);
+  border: 2px solid var(--palo-cream);
+}
+
+.timeline__item--locked .timeline__marker {
+  background: #9aa3ad;
+}
+
+.timeline__card {
+  padding: 0.9rem 1rem;
+  border-radius: 0.95rem;
+  background: var(--palo-white);
+}
+
+.timeline__item--locked .timeline__card {
+  opacity: 0.62;
+}
+
+.timeline__year {
+  margin: 0;
+  font-size: 0.72rem;
+  letter-spacing: 0.05em;
+  text-transform: uppercase;
+  color: var(--palo-navy-muted);
+}
+
+.timeline__card h2 {
+  margin: 0.25rem 0 0.35rem;
+  font-size: 1.05rem;
+}
+
+.timeline__card p {
+  margin: 0;
+  color: var(--palo-navy-muted);
+  font-size: 0.9rem;
+}
+
+.timeline__lock {
+  display: inline-block;
+  margin-top: 0.55rem;
+  font-size: 0.75rem;
+  font-weight: 700;
+  color: var(--palo-navy-muted);
+}

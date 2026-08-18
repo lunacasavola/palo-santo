@@ -1,0 +1,85 @@
+// Paló Santo design tokens — Phase 1 base theme.
+// Visual polish and illustrations land in later phases.
+
+:root {
+  --palo-green: #2f6b4f;
+  --palo-green-dark: #24553f;
+  --palo-green-soft: #dce8e1;
+  --palo-cream: #f3ede3;
+  --palo-cream-deep: #e7dfd2;
+  --palo-navy: #1b2a41;
+  --palo-navy-muted: #5c6b7a;
+  --palo-sand: #d8c7a8;
+  --palo-white: #fffcf7;
+
+  --palo-font-display: 'Fraunces', 'Iowan Old Style', 'Palatino Linotype', Georgia, serif;
+  --palo-font-body: 'Figtree', 'Trebuchet MS', 'Segoe UI', sans-serif;
+
+  /** Ionic color map — light educational/casual look */
+  --ion-color-primary: #2f6b4f;
+  --ion-color-primary-rgb: 47, 107, 79;
+  --ion-color-primary-contrast: #ffffff;
+  --ion-color-primary-contrast-rgb: 255, 255, 255;
+  --ion-color-primary-shade: #295e46;
+  --ion-color-primary-tint: #447a61;
+
+  --ion-color-secondary: #1b2a41;
+  --ion-color-secondary-rgb: 27, 42, 65;
+  --ion-color-secondary-contrast: #ffffff;
+  --ion-color-secondary-contrast-rgb: 255, 255, 255;
+  --ion-color-secondary-shade: #182539;
+  --ion-color-secondary-tint: #323f54;
+
+  --ion-color-tertiary: #d8c7a8;
+  --ion-color-tertiary-rgb: 216, 199, 168;
+  --ion-color-tertiary-contrast: #1b2a41;
+  --ion-color-tertiary-contrast-rgb: 27, 42, 65;
+  --ion-color-tertiary-shade: #beaf94;
+  --ion-color-tertiary-tint: #dccdb1;
+
+  --ion-color-success: #3d7a55;
+  --ion-color-success-rgb: 61, 122, 85;
+  --ion-color-success-contrast: #ffffff;
+  --ion-color-success-contrast-rgb: 255, 255, 255;
+  --ion-color-success-shade: #366b4b;
+  --ion-color-success-tint: #508766;
+
+  --ion-color-warning: #c4a35a;
+  --ion-color-warning-rgb: 196, 163, 90;
+  --ion-color-warning-contrast: #1b2a41;
+  --ion-color-warning-contrast-rgb: 27, 42, 65;
+  --ion-color-warning-shade: #ac8f4f;
+  --ion-color-warning-tint: #caac6b;
+
+  --ion-color-danger: #b04a3a;
+  --ion-color-danger-rgb: 176, 74, 58;
+  --ion-color-danger-contrast: #ffffff;
+  --ion-color-danger-contrast-rgb: 255, 255, 255;
+  --ion-color-danger-shade: #9b4133;
+  --ion-color-danger-tint: #b85c4e;
+
+  --ion-color-medium: #5c6b7a;
+  --ion-color-medium-rgb: 92, 107, 122;
+  --ion-color-medium-contrast: #ffffff;
+  --ion-color-medium-contrast-rgb: 255, 255, 255;
+  --ion-color-medium-shade: #515e6b;
+  --ion-color-medium-tint: #6c7a87;
+
+  --ion-color-light: #f3ede3;
+  --ion-color-light-rgb: 243, 237, 227;
+  --ion-color-light-contrast: #1b2a41;
+  --ion-color-light-contrast-rgb: 27, 42, 65;
+  --ion-color-light-shade: #d6d1c8;
+  --ion-color-light-tint: #f4efe6;
+
+  --ion-background-color: var(--palo-cream);
+  --ion-background-color-rgb: 243, 237, 227;
+  --ion-text-color: var(--palo-navy);
+  --ion-text-color-rgb: 27, 42, 65;
+
+  --ion-toolbar-background: var(--palo-cream);
+  --ion-toolbar-color: var(--palo-navy);
+  --ion-item-background: var(--palo-white);
+
+  --ion-font-family: var(--palo-font-body);
+}

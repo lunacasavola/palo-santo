@@ -1,0 +1,26 @@
+.money {
+  display: inline-flex;
+  flex-direction: column;
+  gap: 0.15rem;
+}
+
+.money__label {
+  font-size: 0.72rem;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+  color: var(--palo-navy-muted);
+}
+
+.money__value {
+  font-family: var(--palo-font-display);
+  font-size: 1.2rem;
+  color: var(--palo-navy);
+}
+
+.money--positive .money__value {
+  color: var(--palo-green-dark);
+}
+
+.money--negative .money__value {
+  color: var(--ion-color-danger);
+}

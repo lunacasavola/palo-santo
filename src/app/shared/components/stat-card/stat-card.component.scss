@@ -1,0 +1,28 @@
+.stat-card {
+  padding: 0.9rem 1rem;
+  border-radius: 1rem;
+  background: var(--palo-white);
+  border: 1px solid color-mix(in srgb, var(--palo-sand) 70%, transparent);
+}
+
+.stat-card__label {
+  margin: 0;
+  font-size: 0.72rem;
+  letter-spacing: 0.05em;
+  text-transform: uppercase;
+  color: var(--palo-navy-muted);
+}
+
+.stat-card__value {
+  margin: 0.35rem 0 0;
+  font-family: var(--palo-font-display);
+  font-size: 1.35rem;
+  color: var(--palo-navy);
+  line-height: 1.15;
+}
+
+.stat-card__hint {
+  margin: 0.35rem 0 0;
+  font-size: 0.8rem;
+  color: var(--palo-navy-muted);
+}

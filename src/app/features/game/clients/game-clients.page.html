@@ -1,0 +1,22 @@
+<section class="panel" *ngIf="snapshot as game">
+  <header class="panel__header">
+    <h1>Clientes</h1>
+    <p>La cantidad es agregada: no simulamos clientes uno por uno.</p>
+  </header>
+
+  <app-stat-card
+    label="Clientes actuales"
+    [value]="'' + game.customers"
+    hint="Valor mock inicial del negocio"
+  ></app-stat-card>
+
+  <div class="panel__note">
+    <h2>Qué los afecta</h2>
+    <ul>
+      <li>Precio y calidad percibida</li>
+      <li>Reputación</li>
+      <li>Eventos y decisiones</li>
+      <li>Demanda del mercado</li>
+    </ul>
+  </div>
+</section>

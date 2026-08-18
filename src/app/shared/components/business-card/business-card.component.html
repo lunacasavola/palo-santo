@@ -1,0 +1,42 @@
+<button
+  type="button"
+  class="business-card"
+  [class.business-card--selected]="selected"
+  [attr.aria-pressed]="selected"
+  (click)="onSelect()"
+>
+  <div
+    class="business-card__media"
+    [style.--accent]="business.accentColor"
+  >
+    <img
+      [src]="business.imagePath"
+      [alt]="'Ilustración de ' + business.name"
+      loading="lazy"
+    />
+  </div>
+
+  <div class="business-card__body">
+    <div class="business-card__title-row">
+      <h2>{{ business.name }}</h2>
+      <span *ngIf="selected" class="business-card__badge" aria-hidden="true">Elegido</span>
+    </div>
+    <p>{{ business.shortDescription }}</p>
+    <ul class="business-card__stats" aria-label="Datos iniciales">
+      <li>
+        <span>Capital</span>
+        <strong>{{ business.initialCapital | arsMoney }}</strong>
+      </li>
+      <li>
+        <span>Clientes</span>
+        <strong>{{ business.initialCustomers }}</strong>
+      </li>
+      <li>
+        <span>Reputación</span>
+        <strong>
+          <app-reputation-stars [value]="business.initialReputation" [compact]="true"></app-reputation-stars>
+        </strong>
+      </li>
+    </ul>
+  </div>
+</button>

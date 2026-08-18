@@ -1,0 +1,45 @@
+<section class="panel" *ngIf="snapshot as game">
+  <header class="panel__header">
+    <h1>Resumen</h1>
+    <p>Vista rápida del estado actual (datos mock de demostración).</p>
+  </header>
+
+  <div class="panel__stats">
+    <app-stat-card
+      label="Capital"
+      [value]="game.capital | arsMoney"
+      hint="Disponible"
+    ></app-stat-card>
+    <app-stat-card
+      label="Clientes"
+      [value]="'' + game.customers"
+      hint="Cartera activa"
+    ></app-stat-card>
+    <app-stat-card
+      label="Mes"
+      [value]="game.currentMonth + ' / 12'"
+      hint="Año {{ game.currentYear }}"
+    ></app-stat-card>
+  </div>
+
+  <div class="panel__reputation">
+    <p>Reputación del negocio</p>
+    <app-reputation-stars [value]="game.reputation"></app-reputation-stars>
+  </div>
+
+  <div class="panel__money">
+    <app-money-display label="Ingresos" [amount]="game.revenue" tone="positive"></app-money-display>
+    <app-money-display label="Gastos" [amount]="game.expenses" tone="negative"></app-money-display>
+    <app-money-display
+      label="Resultado"
+      [amount]="game.profit"
+      [tone]="game.profit >= 0 ? 'positive' : 'negative'"
+    ></app-money-display>
+  </div>
+
+  <app-progress-bar
+    label="Avance de la partida"
+    [value]="game.currentYear"
+    [max]="maxYears"
+  ></app-progress-bar>
+</section>

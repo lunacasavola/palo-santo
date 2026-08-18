@@ -1,0 +1,15 @@
+<section class="panel">
+  <header class="panel__header">
+    <h1>Objetivos</h1>
+    <p>Metas mock configurables. La lógica real llega con el dominio.</p>
+  </header>
+
+  <article class="objective" *ngFor="let objective of objectives">
+    <h2>{{ objective.title }}</h2>
+    <app-progress-bar
+      [label]="objective.progress + ' / ' + objective.target + ' ' + objective.unit"
+      [value]="objective.progress"
+      [max]="objective.target"
+    ></app-progress-bar>
+  </article>
+</section>

@@ -1,0 +1,4 @@
+<div class="money" [class]="'money--' + tone">
+  <span *ngIf="label" class="money__label">{{ label }}</span>
+  <strong class="money__value">{{ amount | arsMoney }}</strong>
+</div>

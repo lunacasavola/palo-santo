@@ -1,0 +1,19 @@
+.stars {
+  display: inline-flex;
+  gap: 0.1rem;
+  line-height: 1;
+}
+
+.stars__item {
+  color: color-mix(in srgb, var(--palo-sand) 80%, #9aa3ad);
+  font-size: 1rem;
+}
+
+.stars__item--full,
+.stars__item--half {
+  color: #c4a35a;
+}
+
+.stars--compact .stars__item {
+  font-size: 0.85rem;
+}

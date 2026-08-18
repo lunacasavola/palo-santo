@@ -1,0 +1,37 @@
+:host {
+  display: block;
+}
+
+.bottom-nav {
+  display: grid;
+  grid-template-columns: repeat(5, minmax(0, 1fr));
+  gap: 0.15rem;
+  padding: 0.45rem 0.35rem calc(0.45rem + env(safe-area-inset-bottom, 0px));
+  background: color-mix(in srgb, var(--palo-white) 92%, var(--palo-cream));
+  border-top: 1px solid color-mix(in srgb, var(--palo-sand) 65%, transparent);
+  backdrop-filter: blur(8px);
+}
+
+.bottom-nav__item {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 0.15rem;
+  min-height: 3.1rem;
+  padding: 0.25rem 0.15rem;
+  border-radius: 0.75rem;
+  color: var(--palo-navy-muted);
+  text-decoration: none;
+  font-size: 0.68rem;
+  font-weight: 600;
+}
+
+.bottom-nav__item ion-icon {
+  font-size: 1.25rem;
+}
+
+.bottom-nav__item--active {
+  color: var(--palo-green-dark);
+  background: var(--palo-green-soft);
+}

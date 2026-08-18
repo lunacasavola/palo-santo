@@ -1,0 +1,29 @@
+<a
+  *ngIf="routerLink; else plainButton"
+  class="ps-button"
+  [class]="'ps-button--' + variant"
+  [class.ps-button--block]="expand === 'block'"
+  [class.ps-button--disabled]="disabled"
+  [routerLink]="disabled ? null : routerLink"
+  [attr.aria-disabled]="disabled"
+  (click)="onPress($event)"
+>
+  <ng-container *ngTemplateOutlet="content"></ng-container>
+</a>
+
+<ng-template #plainButton>
+  <button
+    class="ps-button"
+    [class]="'ps-button--' + variant"
+    [class.ps-button--block]="expand === 'block'"
+    [attr.type]="type"
+    [disabled]="disabled"
+    (click)="onPress($event)"
+  >
+    <ng-container *ngTemplateOutlet="content"></ng-container>
+  </button>
+</ng-template>
+
+<ng-template #content>
+  <ng-content></ng-content>
+</ng-template>

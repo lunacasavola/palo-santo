@@ -1,0 +1,19 @@
+<ion-header *ngIf="snapshot">
+  <ion-toolbar>
+    <ion-buttons slot="start">
+      <ion-back-button [defaultHref]="homeLink" text="Inicio"></ion-back-button>
+    </ion-buttons>
+    <ion-title>{{ snapshot.businessName }}</ion-title>
+    <ion-note slot="end" class="game-year">
+      Año {{ snapshot.currentYear }} · Mes {{ snapshot.currentMonth }}
+    </ion-note>
+  </ion-toolbar>
+</ion-header>
+
+<ion-content class="game-shell">
+  <router-outlet></router-outlet>
+</ion-content>
+
+<ion-footer>
+  <app-bottom-navigation></app-bottom-navigation>
+</ion-footer>

@@ -1,0 +1,7 @@
+{
+  "name": "palo-santo",
+  "integrations": {
+    "capacitor": {}
+  },
+  "type": "angular"
+}

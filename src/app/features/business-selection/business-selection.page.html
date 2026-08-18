@@ -1,0 +1,40 @@
+<ion-header class="selection-header">
+  <ion-toolbar>
+    <ion-buttons slot="start">
+      <ion-back-button [defaultHref]="homeLink" text="Atrás"></ion-back-button>
+    </ion-buttons>
+    <ion-title>Elegí tu negocio</ion-title>
+  </ion-toolbar>
+</ion-header>
+
+<ion-content class="selection">
+  <div class="selection__intro">
+    <p>
+      Cada rubro arranca distinto. Explorá las opciones y elegí con cuál querés
+      escribir tu historia.
+    </p>
+  </div>
+
+  <div class="selection__grid">
+    <app-business-card
+      *ngFor="let business of businesses"
+      [business]="business"
+      [selected]="business.id === selectedBusinessId"
+      (selectBusiness)="onSelect($event)"
+    ></app-business-card>
+  </div>
+</ion-content>
+
+<ion-footer class="selection-footer">
+  <div class="selection-footer__inner">
+    <p *ngIf="selectedBusiness; else chooseHint" class="selection-footer__choice">
+      Seleccionaste <strong>{{ selectedBusiness.name }}</strong>
+    </p>
+    <ng-template #chooseHint>
+      <p class="selection-footer__choice">Seleccioná un negocio para continuar</p>
+    </ng-template>
+    <app-ps-button [disabled]="!selectedBusinessId" (pressed)="continueWithSelection()">
+      Comenzar partida
+    </app-ps-button>
+  </div>
+</ion-footer>

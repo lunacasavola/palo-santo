@@ -1,0 +1,22 @@
+<section class="panel">
+  <header class="panel__header">
+    <h1>Tu historia</h1>
+    <p>Timeline de la partida. Los años futuros quedan bloqueados.</p>
+  </header>
+
+  <ol class="timeline">
+    <li
+      *ngFor="let item of years"
+      class="timeline__item"
+      [class.timeline__item--locked]="item.locked"
+    >
+      <div class="timeline__marker" aria-hidden="true"></div>
+      <div class="timeline__card">
+        <p class="timeline__year">Año {{ item.year }}</p>
+        <h2>{{ item.title }}</h2>
+        <p>{{ item.summary }}</p>
+        <span *ngIf="item.locked" class="timeline__lock">Bloqueado</span>
+      </div>
+    </li>
+  </ol>
+</section>

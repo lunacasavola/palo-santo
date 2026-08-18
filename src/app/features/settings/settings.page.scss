@@ -1,0 +1,22 @@
+.settings {
+  --background: var(--palo-cream);
+}
+
+.settings__panel {
+  margin: 1.2rem;
+  padding: 1.2rem;
+  border-radius: 1rem;
+  background: var(--palo-white);
+}
+
+.settings__panel h2 {
+  margin: 0 0 0.5rem;
+  font-family: var(--palo-font-display);
+  color: var(--palo-navy);
+}
+
+.settings__panel p {
+  margin: 0;
+  color: var(--palo-navy-muted);
+  line-height: 1.45;
+}

@@ -1,0 +1,36 @@
+<ion-content [fullscreen]="true" class="home">
+  <div class="home__scene" aria-hidden="true"></div>
+
+  <div class="home__content">
+    <header class="home__hero">
+      <p class="home__kicker">Simulación educativa</p>
+      <h1 class="home__brand">{{ appName }}</h1>
+      <p class="home__tagline">{{ tagline }}</p>
+    </header>
+
+    <div class="home__actions">
+      <app-ps-button [routerLink]="routes.businessSelection">Nueva partida</app-ps-button>
+
+      <app-ps-button
+        variant="secondary"
+        [routerLink]="routes.gameSummary"
+        [disabled]="!session.hasSavedGame"
+      >
+        Continuar
+      </app-ps-button>
+
+      <p *ngIf="!session.hasSavedGame" class="home__hint">
+        Todavía no hay una partida para continuar.
+      </p>
+    </div>
+
+    <footer class="home__footer">
+      <app-ps-button variant="ghost" [routerLink]="routes.achievements" [expand]="undefined">
+        Logros
+      </app-ps-button>
+      <app-ps-button variant="ghost" [routerLink]="routes.settings" [expand]="undefined">
+        Opciones
+      </app-ps-button>
+    </footer>
+  </div>
+</ion-content>

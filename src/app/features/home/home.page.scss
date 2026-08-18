@@ -1,0 +1,107 @@
+.home {
+  --background: transparent;
+}
+
+.home__scene {
+  position: absolute;
+  inset: 0;
+  background:
+    radial-gradient(ellipse at 15% 10%, rgba(47, 107, 79, 0.18), transparent 42%),
+    radial-gradient(ellipse at 90% 20%, rgba(216, 199, 168, 0.55), transparent 40%),
+    linear-gradient(165deg, #f7f1e7 0%, #ebe3d4 48%, #dfe9e2 100%);
+}
+
+.home__scene::after {
+  content: '';
+  position: absolute;
+  left: -10%;
+  right: -10%;
+  bottom: -8%;
+  height: 42%;
+  background:
+    linear-gradient(180deg, transparent, rgba(27, 42, 65, 0.06)),
+    repeating-linear-gradient(
+      -12deg,
+      transparent,
+      transparent 18px,
+      rgba(47, 107, 79, 0.05) 18px,
+      rgba(47, 107, 79, 0.05) 19px
+    );
+  border-radius: 40% 40% 0 0;
+}
+
+.home__content {
+  position: relative;
+  z-index: 1;
+  min-height: 100%;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  padding: calc(2.4rem + env(safe-area-inset-top, 0px)) 1.4rem
+    calc(1.4rem + env(safe-area-inset-bottom, 0px));
+}
+
+.home__hero {
+  margin-top: 8vh;
+  text-align: center;
+  animation: home-rise 480ms ease both;
+}
+
+.home__kicker {
+  margin: 0 0 0.7rem;
+  font-size: 0.78rem;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: var(--palo-navy-muted);
+}
+
+.home__brand {
+  margin: 0;
+  font-family: var(--palo-font-display);
+  font-size: clamp(2.8rem, 12vw, 3.6rem);
+  line-height: 0.98;
+  color: var(--palo-green-dark);
+  text-wrap: balance;
+}
+
+.home__tagline {
+  margin: 0.9rem auto 0;
+  max-width: 16rem;
+  font-size: 1.15rem;
+  color: var(--palo-navy);
+}
+
+.home__actions {
+  display: grid;
+  gap: 0.75rem;
+  margin: 2rem 0;
+  animation: home-rise 560ms ease both;
+  animation-delay: 80ms;
+}
+
+.home__hint {
+  margin: 0.15rem 0 0;
+  text-align: center;
+  font-size: 0.85rem;
+  color: var(--palo-navy-muted);
+}
+
+.home__footer {
+  display: flex;
+  justify-content: center;
+  gap: 1.4rem;
+  padding-bottom: 0.4rem;
+  animation: home-rise 620ms ease both;
+  animation-delay: 140ms;
+}
+
+@keyframes home-rise {
+  from {
+    opacity: 0;
+    transform: translateY(12px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
